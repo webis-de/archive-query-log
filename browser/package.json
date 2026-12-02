@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@angular/build": "^21.2.29",
-    "@angular/cli": "^21.2.29",
+    "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^21.2.25",
     "@tailwindcss/postcss": "^4.1.17",
     "@types/jasmine": "5.1.15",
